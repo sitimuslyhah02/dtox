@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>D-TOX — Curated Fashion</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Space+Mono:ital@0;1&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- LOADING SCREEN -->
+  <div class="loader" id="loader">
+    <div class="loader-inner">
+      <span class="loader-brand">D-TOX</span>
+      <div class="loader-bar"><div class="loader-fill" id="loaderFill"></div></div>
+    </div>
+  </div>
+
+  <!-- NAVBAR -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-wrap">
+      <a href="#" class="brand">D-<span>TOX</span></a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">Studio</a></li>
+        <li><a href="#lookbook">Lookbook</a></li>
+        <li><a href="#shop">Shop</a></li>
+        <li><a href="#process">Process</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <div class="nav-right">
+        <a href="https://wa.me/628975959729?text=Halo%20D-TOX!%20Saya%20mau%20order" class="nav-order" target="_blank">Order →</a>
+        <button class="burger" id="burger">☰</button>
+      </div>
+    </div>
+    <ul class="mob-menu" id="mobMenu">
+      <li><a href="#about" onclick="closeMob()">Studio</a></li>
+      <li><a href="#lookbook" onclick="closeMob()">Lookbook</a></li>
+      <li><a href="#shop" onclick="closeMob()">Shop</a></li>
+      <li><a href="#process" onclick="closeMob()">Process</a></li>
+      <li><a href="#contact" onclick="closeMob()">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="hero-text">
+      <div class="hero-label">
+        <span class="dot-pulse"></span>
+        D-TOX 2022 Collection
+      </div>
+      <h1 class="hero-title">
+        <span class="line" data-text="Wear">Built</span>
+        <span class="line accent" data-text="Less,">to,</span>
+        <span class="line" data-text="Mean">Stand</span>
+        <span class="line" data-text="More.">Out.</span>
+      </h1>
+      <p>D-TOX D-TOX hadir sebagai fashion brand yang menghadirkan koleksi pilihan dari Korea, China, dan Thailand dengan sentuhan minimalis, modern, dan street aesthetic.</p>
+      <div class="hero-cta">
+        <a href="#shop" class="btn-dark">Explore Collection</a>
+        <a href="#lookbook" class="btn-line">View Lookbook</a>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="hero-img-frame">
+        <img src="logo.jpg" alt="crts.room hero" onerror="this.style.display='none'">
+        <div class="frame-placeholder"><br></div>
+        <div class="frame-tag">
+          <span>D-Tox</span>
+          <span>© 2022</span>
+        </div>
+      </div>
+      <div class="hero-side-text">CURATED FASHION STUDIO</div>
+    </div>
+  </section>
+
+  <!-- MARQUEE -->
+  <div class="marquee">
+    <div class="marquee-inner">
+      <span>D-TOX</span><span>—</span>
+      <span>CURATED FASHION</span><span>—</span>
+      <span>MINIMAL-MODERN-TIMELESS</span><span>—</span>
+      <span>KOREA-CHINA-THAILAND</span><span>—</span>
+      <span>PREMIUM QUALITY</span><span>—</span>
+      <span>EVERYDAY STYLE</span><span>—</span>
+      <span>D-TOX YOUR STYLE</span><span>—</span>
+    </div>
+  </div>
+
+  <!-- ABOUT / STUDIO -->
+  <section class="about" id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-img-grid">
+          <div class="ab-img tall">
+            <img src="KATALOG 1.jpg" alt="Studio" onerror="this.style.display='none'">
+            <div class="ab-placeholder"></div>
+          </div>
+          <div class="ab-img short">
+            <img src="KATALOG MODEL.jpg" alt="Studio" onerror="this.style.display='none'">
+            <div class="ab-placeholder"></div>
+          </div>
+        </div>
+        <div class="about-content">
+          <span class="sec-label">/ CURATED FASHION</span>
+          <h2>Bukan Sekadar<br>Jastip — ini <em>D-TOX</em></h2>
+          <p>D-TOX hadir sebagai fashion curator yang membawakan koleksi pilihan dari Korea, China, dan Thailand
+
+Setiap item dipilih berdasarkan kualitas, tren terbaru, dan detail desain agar setiap outfit yang kamu pakai terasa lebih premium dan berbeda.
+
+Kami tidak hanya membelikan produk, tetapi membantu kamu menemukan fashion yang sesuai dengan karakter dan gayamu..</p>
+          <p>Fashion terbaik tidak harus dicari. Biarkan D-TOX yang memilihkannya untukmu.</p>
+          <div class="about-numbers">
+            <div class="num-item">
+              <strong>250+</strong>
+              <span>Produk Terkurasi</span>
+            </div>
+            <div class="num-item">
+              <strong>100%</strong>
+              <span>Trusted Supplier</span>
+            </div>
+            <div class="num-item">
+              <strong>Fast</strong>
+              <span>Pre-Order & Jastip Service</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- LOOKBOOK -->
+  <section class="lookbook" id="lookbook">
+    <div class="container">
+      <div class="sec-head">
+        <span class="sec-label">/ Lookbook</span>
+        <h2>D-Tox <em>Collection</em></h2>
+      </div>
+      <div class="lookbook-grid">
+        <div class="lb-item tall reveal">
+          <img src="hoodie.jpg" alt="Look 1" onerror="this.style.display='none'">
+          <div class="lb-placeholder"></div>
+          <div class="lb-info">
+            <span>Look 01</span>
+            <p>Monochrome Essential</p>
+          </div>
+        </div>
+        <div class="lb-col">
+          <div class="lb-item reveal">
+            <img src="jaket leather.jpg" alt="Look 2" onerror="this.style.display='none'">
+            <div class="lb-placeholder"></div>
+            <div class="lb-info">
+              <span>Look 02</span>
+              <p>Structured Layer</p>
+            </div>
+          </div>
+          <div class="lb-item reveal">
+            <img src="tas enhypen.jpg" alt="Look 3" onerror="this.style.display='none'">
+            <div class="lb-placeholder"></div>
+            <div class="lb-info">
+              <span>Look 03</span>
+              <p>Clean Minimal</p>
+            </div>
+          </div>
+        </div>
+        <div class="lb-item tall reveal">
+          <img src="longsleve.jpg" alt="Look 4" onerror="this.style.display='none'">
+          <div class="lb-placeholder"></div>
+          <div class="lb-info">
+            <span>Look 04</span>
+            <p>Studio Edit</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SHOP -->
+  <section class="shop" id="shop">
+    <div class="container">
+      <div class="sec-head">
+        <span class="sec-label">/ Shop</span>
+        <h2>Available <em>Pieces</em></h2>
+        <p>Semua item tersedia dalam warna hitam, abu, atau putih</p>
+      </div>
+      <div class="shop-grid">
+
+        <!-- Item 1 -->
+        <div class="shop-card reveal">
+          <div class="shop-img">
+            <img src="boot.jpg" alt="Piece 001" onerror="this.style.display='none'">
+            <div class="shop-placeholder"></div>
+            <div class="shop-num">001</div>
+            <a href="https://wa.me/628XXXXXXXXXX?text=Halo!%20Saya%20tertarik%20dengan%20Oversized%20Shirt%20001" class="shop-overlay" target="_blank">
+              <span>Order This →</span>
+            </a>
+          </div>
+          <div class="shop-info">
+            <div class="shop-top">
+              <h3>Noir Buckle Boots</h3>
+              <span class="shop-price">Rp 589.000</span>
+            </div>
+            <p>Boots premium berbahan leather dengan detail buckle metal dan resleting depan. Memberikan tampilan bold, edgy, dan cocok dipadukan dengan outfit streetwear maupun Y2K.</p>
+            <div class="shop-colors">
+              <span class="sc black" title="Black"></span>
+              <span class="sc white" title="White"></span>
+              <span class="sc gray" title="Gray"></span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 2 -->
+        <div class="shop-card reveal">
+          <div class="shop-img">
+            <img src="tas kulit.jpg" alt="Piece 002" onerror="this.style.display='none'">
+            <div class="shop-placeholder"></div>
+            <div class="shop-num">002</div>
+            <span class="shop-badge">Best</span>
+            <a href="https://wa.me/628XXXXXXXXXX?text=Halo!%20Saya%20tertarik%20dengan%20Wide%20Trouser%20002" class="shop-overlay" target="_blank">
+              <span>Order This →</span>
+            </a>
+          </div>
+          <div class="shop-info">
+            <div class="shop-top">
+              <h3>Shadow Chain Shoulder Bag</h3>
+              <span class="shop-price">Rp 310.000</span>
+            </div>
+            <p>Shoulder bag bergaya vintage dengan aksen chain metal dan material leather premium. Ringkas, stylish, dan sempurna untuk melengkapi penampilan sehari-hari.
+.</p>
+            <div class="shop-colors">
+              <span class="sc black" title="Black"></span>
+              <span class="sc gray" title="Gray"></span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 3 -->
+        <div class="shop-card reveal">
+          <div class="shop-img">
+            <img src="topi.jpg" alt="Piece 003" onerror="this.style.display='none'">
+            <div class="shop-placeholder"></div>
+            <div class="shop-num">003</div>
+            <a href="https://wa.me/628XXXXXXXXXX?text=Halo!%20Saya%20tertarik%20dengan%20Minimal%20Tee%20003" class="shop-overlay" target="_blank">
+              <span>Order This →</span>
+            </a>
+          </div>
+          <div class="shop-info">
+            <div class="shop-top">
+              <h3>Urban Camo Cap</h3>
+              <span class="shop-price">Rp 225.000</span>
+            </div>
+            <p>Topi baseball bermotif camouflage dengan bordir logo premium. Menggunakan bahan yang ringan dan nyaman, cocok untuk melengkapi gaya casual maupun streetwear.</p>
+            <div class="shop-colors">
+              <span class="sc black" title="Black"></span>
+              <span class="sc white" title="White"></span>
+              <span class="sc gray" title="Gray"></span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 4 -->
+        <div class="shop-card reveal">
+          <div class="shop-img">
+            <img src="Puma balerina_.jpg" alt="Piece 004" onerror="this.style.display='none'">
+            <div class="shop-placeholder">PIECE 004</div>
+            <div class="shop-num">004</div>
+            <span class="shop-badge">New</span>
+            <a href="https://wa.me/628XXXXXXXXXX?text=Halo!%20Saya%20tertarik%20dengan%20Studio%20Jacket%20004" class="shop-overlay" target="_blank">
+              <span>Order This →</span>
+            </a>
+          </div>
+          <div class="shop-info">
+            <div class="shop-top">
+              <h3>Ballet Sneakers</h3>
+              <span class="shop-price">Rp 1.990.000</span>
+            </div>
+            <p>Sneakers bergaya retro dengan siluet klasik dan material premium. Ringan, nyaman dipakai sepanjang hari, serta mudah dipadukan dengan berbagai outfit casual maupun streetwear.</p>
+            <div class="shop-colors">
+              <span class="sc black" title="Black"></span>
+              <span class="sc gray" title="Gray"></span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 5 -->
+        <div class="shop-card reveal">
+          <div class="shop-img">
+            <img src="Y2K Embroidered Jeans - Litlookz Studio.jpg" alt="Piece 005" onerror="this.style.display='none'">
+            <div class="shop-placeholder"></div>
+            <div class="shop-num">005</div>
+            <a href="https://wa.me/628XXXXXXXXXX?text=Halo!%20Saya%20tertarik%20dengan%20Cargo%20Pant%20005" class="shop-overlay" target="_blank">
+              <span>Order This →</span>
+            </a>
+          </div>
+          <div class="shop-info">
+            <div class="shop-top">
+              <h3>Urban Camo Cargo Shorts</h3>
+              <span class="shop-price">Rp 485.000</span>
+            </div>
+            <p>> Cargo shorts bermotif camouflage dengan desain oversized dan kantong multifungsi. Dibuat dari bahan yang ringan dan nyaman untuk memberikan tampilan streetwear yang bold dan effortless.
+.</p>
+            <div class="shop-colors">
+              <span class="sc black" title="Black"></span>
+              <span class="sc gray" title="Gray"></span>
+              <span class="sc white" title="Off White"></span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 6 -->
+        <div class="shop-card reveal">
+          <div class="shop-img">
+            <img src="longsleve 2.jpg" alt="Piece 006" onerror="this.style.display='none'">
+            <div class="shop-placeholder"></div>
+            <div class="shop-num">006</div>
+            <span class="shop-badge">New</span>
+            <a href="https://wa.me/628XXXXXXXXXX?text=Halo!%20Saya%20tertarik%20dengan%20Knit%20Vest%20006" class="shop-overlay" target="_blank">
+              <span>Order This →</span>
+            </a>
+          </div>
+          <div class="shop-info">
+            <div class="shop-top">
+              <h3>Starline Knit Top</h3>
+              <span class="shop-price">Rp 295.000</span>
+            </div>
+            <p>Knit top lengan panjang dengan detail motif bintang yang ikonik. Menggunakan bahan rajut premium yang lembut, nyaman, dan mudah dipadukan dengan denim maupun cargo untuk tampilan Y2K modern.</p>
+            <div class="shop-colors">
+              <span class="sc black" title="Black"></span>
+              <span class="sc white" title="White"></span>
+              <span class="sc gray" title="Gray"></span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- PROCESS -->
+  <section class="process" id="process">
+    <div class="container">
+      <div class="sec-head">
+        <span class="sec-label">/ Process</span>
+        <h2>How it <em>Work</em></h2>
+      </div>
+      <div class="process-steps">
+        <div class="ps-item reveal">
+          <div class="ps-line"></div>
+          <div class="ps-num">01</div>
+          <div class="ps-content">
+            <h3>Explore Collection</h3>
+            <p>Temukan koleksi fashion import pilihan yang telah dikurasi oleh D-Tox.</p>
+          </div>
+        </div>
+        <div class="ps-item reveal">
+          <div class="ps-line"></div>
+          <div class="ps-num">02</div>
+          <div class="ps-content">
+            <h3>Place Your Order</h3>
+            <p>Hubungi kami via WhatsApp, Dengan detail produk yang ingin di pesan.</p>
+          </div>
+        </div>
+        <div class="ps-item reveal">
+          <div class="ps-line"></div>
+          <div class="ps-num">03</div>
+          <div class="ps-content">
+            <h3>Konfirmasi & Payment</h3>
+            <p>Lakukan Pembayaran yang sesuai invoice yang telah dikirim oleh tim kami.</p>
+          </div>
+        </div>
+        <div class="ps-item reveal">
+          <div class="ps-line"></div>
+          <div class="ps-num">04</div>
+          <div class="ps-content">
+            <h3>Ready To Wear</h3>
+            <p>Pesanan di proses, dikemas dengan rapi, lalu dikirim langsung ke alamatmu.</p>
+          </div>
+        </div>
+      </div>
+      <div class="process-cta">
+        <a href="https://wa.me/628XXXXXXXXXX?text=Halo%20crts.room!%20Saya%20mau%20order" class="btn-dark" target="_blank">Start Order →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact" id="contact">
+    <div class="container">
+      <div class="contact-grid">
+        <div class="contact-left">
+          <span class="sec-label">/ Contact</span>
+          <h2>Let's <em>Connect</em></h2>
+          <p>Kami siap membantu setiap pertanyaan mengenai produk, ukuran, ketersediaan stok, hingga layanan pre-order dan personal sourcing.
+
+Hubungi tim D-TOX dan temukan koleksi pilihan yang sesuai dengan gayamu.</p>
+          <div class="contact-links">
+            <a href="https://wa.me/62 889-7595-9729" target="_blank" class="c-link">
+              <span class="c-icon">WA</span>
+              <div>
+                <strong>WhatsApp</strong>
+                <span>+62 889-7595-9729</span>
+              </div>
+              <span class="c-arrow">→</span>
+            </a>
+            <a href="https://instagram.com/D-Tox" target="_blank" class="c-link">
+              <span class="c-icon">IG</span>
+              <div>
+                <strong>Instagram</strong>
+                <span>@dtox.id</span>
+              </div>
+              <span class="c-arrow">→</span>
+            </a>
+            <div class="c-link">
+              <span class="c-icon">📍</span>
+              <div>
+                <strong>Location</strong>
+                <span>Surabaya, Jawa Timur</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="contact-right">
+          <div class="contact-box">
+            <p class="contact-quote">"Style is not about following trends. It's about creating your own identity."</p>
+            <span>— D-Tox </span>
+            <div class="contact-hours">
+              <strong>Hours</strong>
+              <span>Mon–Sat / 09.00–21.00 WIB</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <a href="#" class="brand footer-brand">D-Tox<span></span></a>
+        <nav class="footer-nav">
+          <a href="#about">Studio</a>
+          <a href="#lookbook">Lookbook</a>
+          <a href="#shop">Shop</a>
+          <a href="#process">Process</a>
+          <a href="#contact">Contact</a>
+        </nav>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2022 D-Tox — Curated Fashion</p>
+        <p>Wear Less, Mean More.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
